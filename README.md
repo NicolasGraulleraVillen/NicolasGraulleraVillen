@@ -6,8 +6,8 @@ I care about the math behind models (inference, optimization, linear algebra) an
 
 **Selected work**
 - [Statistical inference on competitive data](https://github.com/NicolasGraulleraVillen/lol-inferencia-estadistica) — ETL + APIs + hypothesis tests (2,000 matches / 20,000 rows)
+- [CNN with Pytorch](https://github.com/NicolasGraulleraVillen/CNNs_from_zero)
 - [Kaggle notebooks](https://github.com/NicolasGraulleraVillen/kaggle-ml-notebooks) — classification and regression (CatBoost, XGBoost, Optuna)
 - [Galois theory visualizations](https://github.com/NicolasGraulleraVillen/Teoria-de-Galois)
-- [CNN with Pytorch](https://github.com/NicolasGraulleraVillen/CNNs_from_zero)
 
 LinkedIn: https://www.linkedin.com/in/nicolás-graullera-villén-4ba3a2392
